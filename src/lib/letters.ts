@@ -26,6 +26,17 @@ function getPdfUrl(year: number, month: number): string {
 // Dados das cartas mensais (APENAS DE 2023 PARA FRENTE)
 export const lettersData: MonthlyLetter[] = [
 
+
+    {
+    id: '2026-011',
+    year: 2026,
+    month: 11,
+    monthName: 'Novembro',
+    pdfUrl: '/pdfs/pt/2026-11.pdf', 
+    pdfUrlEn: '/pdfs/en/2026-11.pdf', 
+    publishedDate: '2026-11-0',
+    fileSize: '249 KB',
+  },
   {
     id: '2026-010',
     year: 2026,
