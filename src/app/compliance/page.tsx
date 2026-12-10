@@ -51,7 +51,7 @@ const documents = [
     id: 'politica-gestao-risco',
     namePt: 'Política de Gestão de Risco',
     nameEn: 'Risk Management Policy',
-    fileName: 'politica-gestao-risco.pdf',
+    fileName: '3V-Capital-I-Politica-de-Gestao-de-Risco-Nov-2026.pdf',
     fileSize: '1.1 MB'
   },
   {
@@ -65,7 +65,7 @@ const documents = [
     id: 'politica-selecao-alocacao',
     namePt: 'Política de Seleção e Alocação de Investimentos',
     nameEn: 'Investment Selection and Allocation Policy',
-    fileName: '3V-Capital-I-Politica-de-Selecao-e-Alocacao-de-Investimentos.pdf',
+    fileName: '3V-Capital-I-Politica-de-Selecao-e-Alocacao-de-Investimentos-Versao-Revisada-Dez-2026.pdf',
     fileSize: '57 KB'
   },
   {
